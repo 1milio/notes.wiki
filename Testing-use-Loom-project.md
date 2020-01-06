@@ -1,4 +1,4 @@
-# If possibile, iw ould like to use new fiber flavour in jdk 14:
+# If possibile, i would like to use new fiber flavour in jdk 14:
 * download latest loom enabled jdk (14) https://jdk.java.net/loom/
 * try to create a big loop to generate 1ML of request to our website.
 * found interesting code on: https://github.com/forax/loom-fiber
