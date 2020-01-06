@@ -1,4 +1,4 @@
-# a lot of things
+# a lot of things to study before find a solution.
 
 
 ### quarkus
